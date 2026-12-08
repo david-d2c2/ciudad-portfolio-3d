@@ -23,7 +23,7 @@ Sin framework, sin compilación y sin servidor: HTML, CSS y JavaScript con [thre
 ## Empezar
 
 ```bash
-git clone <url-de-este-repositorio> mi-portfolio
+git clone https://github.com/david-d2c2/ciudad-portfolio-3d.git mi-portfolio
 cd mi-portfolio
 python -m http.server 8000 --directory public
 ```
