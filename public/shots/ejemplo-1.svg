@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="480" viewBox="0 0 768 480">
+  <rect width="768" height="480" fill="#07090f"/>
+  <rect width="768" height="64" fill="#94BE1F"/>
+  <g fill="#94BE1F" opacity=".28">
+    <rect x="56" y="330" width="200" height="96" rx="8"/>
+    <rect x="284" y="330" width="200" height="96" rx="8"/>
+    <rect x="512" y="330" width="200" height="96" rx="8"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-weight="700">
+    <text x="56" y="190" font-size="68" fill="#e9ebf2">Tu nombre</text>
+    <text x="56" y="256" font-size="34" fill="#94BE1F">Pon aquí tu captura · 768×480</text>
+  </g>
+</svg>

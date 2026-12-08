@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Tu Nombre · Portfolio en 3D</title>
+  <meta name="description" content="Recorre una ciudad en 3D y deja que un androide te cuente mis proyectos.">
+  <link rel="canonical" href="https://example.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:title" content="Tu Nombre · Portfolio en 3D">
+  <meta property="og:description" content="Recorre una ciudad en 3D y deja que un androide te cuente mis proyectos.">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Tu Nombre">
+  <meta property="og:image" content="https://example.com/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ciudad en 3D de noche con mis proyectos">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Tu Nombre">
+  <meta name="theme-color" content="#07090f">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://example.com/", "name": "Tu Nombre · Portfolio en 3D", "inLanguage": "es-ES", "mainEntity": {"@type": "Person", "name": "Tu Nombre", "url": "https://example.com/"}}</script>
+  <link rel="stylesheet" href="./style.css">
+  <noscript><style>#plain { display: block; } #stage, #bar, #intro, #dock { display: none; }</style></noscript>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./main.js"></script>
+</head>
+<body data-mode="loading">
+  <noscript><p class="noscript">Activa JavaScript para recorrer la ciudad en 3D.</p></noscript>
+
+  <div id="stage"><canvas id="scene" aria-hidden="true"></canvas></div>
+
+  <header id="bar" inert>
+    <span id="brand"></span>
+    <div class="toggles">
+      <button type="button" id="voice">Sonido: sí</button>
+      <button type="button" id="motion">Movimiento: sí</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="intro">
+      <h1 id="intro-heading">Mis proyectos, contados en voz alta.</h1>
+      <p id="intro-text">Un androide te presenta cada uno. Elige un proyecto en la escena o en la lista de abajo.</p>
+      <button type="button" id="enter" class="solid" disabled>Cargando…</button>
+    </section>
+
+    <div id="dock" inert>
+      <div id="detail" hidden>
+        <article id="screen" aria-labelledby="p-name">
+          <p id="p-category" class="label"></p>
+          <h2 id="p-name"></h2>
+          <div class="actions">
+            <a id="p-link" class="solid" target="_blank" rel="noopener">Ver proyecto</a>
+            <span id="p-nolink" class="label">Enlace pendiente</span>
+            <button type="button" id="back">Volver a la ciudad</button>
+          </div>
+        </article>
+        <p id="bubble"><span id="said"></span><span id="unsaid"></span></p>
+      </div>
+      <p id="hint" hidden>Escoge un edificio y te cuento el proyecto <span aria-hidden="true">↓</span></p>
+      <nav aria-label="Proyectos"><ol id="index"></ol><button type="button" id="all">Proyectos</button></nav>
+    </div>
+
+    <section id="plain">
+      <h1 id="plain-heading">Mis proyectos</h1>
+      <!-- Static copy of site.json for crawlers and no-JS visitors; main.js replaces it -->
+      <ul id="plain-list">
+        <li style="--project: #94BE1F"><p class="label">Quién eres</p><h2>Tu nombre</h2><p>El edificio principal es para ti: quién eres, qué haces y desde dónde.</p><a href="https://example.com/" target="_blank" rel="noopener">Visitar mi web</a></li>
+        <li style="--project: #6FD3A6"><p class="label">Servicios</p><h2>Trabaja conmigo</h2><p>Cuenta lo que ofreces y cómo pueden contratarte.</p><a href="https://example.com/" target="_blank" rel="noopener">Ver proyecto</a></li>
+        <li style="--project: #E4685D"><p class="label">Automatización</p><h2>Proyecto Alfa</h2><p>Un flujo que ahorra horas de trabajo manual. Explica el problema y el resultado.</p><a href="https://example.com/" target="_blank" rel="noopener">Ver proyecto</a></li>
+        <li style="--project: #C98B5A"><p class="label">Campaña</p><h2>Proyecto Beta</h2><p>Una campaña o un lanzamiento. Di qué se hizo y qué cambió.</p><a href="https://example.com/" target="_blank" rel="noopener">Ver proyecto</a></li>
+        <li style="--project: #E8A33D"><p class="label">Vídeo</p><h2>Proyecto Gamma</h2><p>Un trabajo audiovisual. Una frase sobre la idea y otra sobre cómo se hizo.</p><a href="https://example.com/" target="_blank" rel="noopener">Ver proyecto</a></li>
+        <li style="--project: #5FB6C4"><p class="label">Agentes de IA</p><h2>Proyecto Delta</h2><p>Una herramienta o un experimento con inteligencia artificial.</p><a href="https://example.com/" target="_blank" rel="noopener">Ver proyecto</a></li>
+        <li style="--project: #7C9CF5"><p class="label">Formación</p><h2>Proyecto Épsilon</h2><p>Un curso, un taller o una guía que hayas publicado.</p><a href="https://example.com/" target="_blank" rel="noopener">Ver proyecto</a></li>
+        <li style="--project: #D96BC0"><p class="label">Producto web</p><h2>Proyecto Zeta</h2><p>Una aplicación o un producto propio, con su enlace.</p><a href="https://example.com/" target="_blank" rel="noopener">Ver proyecto</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <p id="status" class="visually-hidden" aria-live="polite"></p>
+</body>
+</html>

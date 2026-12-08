@@ -1,0 +1,99 @@
+{
+  "title": "Tu Nombre",
+  "intro": {
+    "heading": "Mis proyectos, contados en voz alta.",
+    "text": "Un androide te presenta cada uno. Elige un proyecto en la escena o en la lista de abajo."
+  },
+  "greeting": {
+    "say": "¡Hola! Te doy la bienvenida a mi ciudad: cada edificio es un proyecto. Elige el que quieras y te lo cuento."
+  },
+  "accent": "#94BE1F",
+  "banner": [
+    "TU NOMBRE",
+    "A QUÉ TE DEDICAS"
+  ],
+  "projects": [
+    {
+      "name": "Tu nombre",
+      "category": "Quién eres",
+      "description": "El edificio principal es para ti: quién eres, qué haces y desde dónde.",
+      "say": "Tu nombre. El edificio principal es para ti: quién eres, qué haces y desde dónde.",
+      "shot": "shots/ejemplo-1.svg",
+      "icon": "star",
+      "color": "#94BE1F",
+      "url": "https://example.com/",
+      "main": true,
+      "linkLabel": "Visitar mi web"
+    },
+    {
+      "name": "Trabaja conmigo",
+      "category": "Servicios",
+      "description": "Cuenta lo que ofreces y cómo pueden contratarte.",
+      "say": "Trabaja conmigo. Cuenta lo que ofreces y cómo pueden contratarte.",
+      "shot": "shots/ejemplo-2.svg",
+      "icon": "chat",
+      "color": "#6FD3A6",
+      "url": "https://example.com/"
+    },
+    {
+      "name": "Proyecto Alfa",
+      "category": "Automatización",
+      "description": "Un flujo que ahorra horas de trabajo manual. Explica el problema y el resultado.",
+      "say": "Proyecto Alfa. Un flujo que ahorra horas de trabajo manual. Explica el problema y el resultado.",
+      "shot": "shots/ejemplo-3.svg",
+      "icon": "gears",
+      "color": "#E4685D",
+      "url": "https://example.com/"
+    },
+    {
+      "name": "Proyecto Beta",
+      "category": "Campaña",
+      "description": "Una campaña o un lanzamiento. Di qué se hizo y qué cambió.",
+      "say": "Proyecto Beta. Una campaña o un lanzamiento. Di qué se hizo y qué cambió.",
+      "shot": "shots/ejemplo-4.svg",
+      "icon": "megaphone",
+      "color": "#C98B5A",
+      "url": "https://example.com/"
+    },
+    {
+      "name": "Proyecto Gamma",
+      "category": "Vídeo",
+      "description": "Un trabajo audiovisual. Una frase sobre la idea y otra sobre cómo se hizo.",
+      "say": "Proyecto Gamma. Un trabajo audiovisual. Una frase sobre la idea y otra sobre cómo se hizo.",
+      "shot": "shots/ejemplo-5.svg",
+      "icon": "play",
+      "color": "#E8A33D",
+      "url": "https://example.com/"
+    },
+    {
+      "name": "Proyecto Delta",
+      "category": "Agentes de IA",
+      "description": "Una herramienta o un experimento con inteligencia artificial.",
+      "say": "Proyecto Delta. Una herramienta o un experimento con inteligencia artificial.",
+      "shot": "shots/ejemplo-6.svg",
+      "icon": "agents",
+      "color": "#5FB6C4",
+      "url": "https://example.com/"
+    },
+    {
+      "name": "Proyecto Épsilon",
+      "category": "Formación",
+      "description": "Un curso, un taller o una guía que hayas publicado.",
+      "say": "Proyecto Épsilon. Un curso, un taller o una guía que hayas publicado.",
+      "shot": "shots/ejemplo-7.svg",
+      "icon": "cap",
+      "color": "#7C9CF5",
+      "url": "https://example.com/"
+    },
+    {
+      "name": "Proyecto Zeta",
+      "category": "Producto web",
+      "description": "Una aplicación o un producto propio, con su enlace.",
+      "say": "Proyecto Zeta. Una aplicación o un producto propio, con su enlace.",
+      "shot": "shots/ejemplo-8.svg",
+      "icon": "qr",
+      "color": "#D96BC0",
+      "url": "https://example.com/"
+    }
+  ]
+}
